@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plants vs Zombies - Modern Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header class="topbar">
+        <div class="logo">🌻 PLANTS <span>VS</span> ZOMBIES</div>
+        <div class="stats">
+            <div class="sun-box">☀️ <span id="sun">150</span></div>
+            <div class="level">LEVEL <span id="level">01</span></div>
+        </div>
+    </header>
+
+    <main class="game-layout">
+
+        <section class="sidebar">
+            <h3>🌱 CHỌN CÂY</h3>
+
+            <button class="plant-card selected" data-plant="pea">
+                <span class="plant-icon">🌱</span>
+                <span>Peashooter</span>
+                <b>100 ☀️</b>
+            </button>
+
+            <button class="plant-card" data-plant="sun">
+                <span class="plant-icon">🌻</span>
+                <span>Sunflower</span>
+                <b>50 ☀️</b>
+            </button>
+
+            <button class="plant-card" data-plant="wall">
+                <span class="plant-icon">🥬</span>
+                <span>Wall-nut</span>
+                <b>75 ☀️</b>
+            </button>
+
+            <div class="instructions">
+                <h4>HƯỚNG DẪN</h4>
+                <p>1. Chọn loại cây.</p>
+                <p>2. Nhấn vào ô đất để trồng.</p>
+                <p>3. Thu thập mặt trời.</p>
+                <p>4. Ngăn zombie vào nhà!</p>
+            </div>
+        </section>
+
+        <section class="battle-area">
+
+            <div class="battle-header">
+                <span>🏡 YOUR GARDEN</span>
+                <span id="status">READY TO FIGHT</span>
+            </div>
+
+            <div id="garden" class="garden">
+                <div class="house">🏠</div>
+                <div class="lawn-grid" id="lawn"></div>
+                <div class="zombie-layer" id="zombies"></div>
+                <div class="bullet-layer" id="bullets"></div>
+            </div>
+
+            <div class="bottom-bar">
+                <button id="startBtn" class="start-btn">▶ START GAME</button>
+                <button id="pauseBtn" class="pause-btn">Ⅱ PAUSE</button>
+                <button id="restartBtn" class="restart-btn">↻ RESTART</button>
+            </div>
+
+            <div class="progress">
+                <span>WAVE PROGRESS</span>
+                <div class="progress-track">
+                    <div id="progressFill"></div>
+                </div>
+                <span id="waveText">0 / 20</span>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+<div id="message" class="message"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
